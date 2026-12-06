@@ -14,3 +14,6 @@ Goal: big-tech coding interviews (algorithms + SQL up to Hard) by summer 2027.
 | Date | Topics | File |
 |---|---|---|
 | 2026-11-30 | Numbers, variables, `//` `%` `**`, f-strings, list indexing and copying | [day01_numbers_variables.ipynb](day01_numbers_variables.ipynb) |
+| 2026-12-02 | Strings: indexing, slicing, f-strings | [day02_strings_lists.ipynb](day02_strings_lists.ipynb) |
+| 2026-12-04 | Lists: append vs extend, sort, pop vs indexing | [day03_lists.ipynb](day03_lists.ipynb) |
+| 2026-12-06 | if / elif / else, comparison operators, even/odd with `%` | [day04_if.ipynb](day04_if.ipynb) |
