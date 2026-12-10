@@ -18,3 +18,4 @@ Goal: big-tech coding interviews (algorithms + SQL up to Hard) by summer 2027.
 | 2026-12-04 | Lists: append vs extend, sort, pop vs indexing | [day03_lists.ipynb](day03_lists.ipynb) |
 | 2026-12-06 | if / elif / else, comparison operators, even/odd with `%` | [day04_if.ipynb](day04_if.ipynb) |
 | 2026-12-08 | while / for loops, range, running sum, finding the max without max() | [day05_loops.ipynb](day05_loops.ipynb) |
+| 2026-12-09 | Functions (def, return), input() + int(), even_sum | [day06_functions_input.ipynb](day06_functions_input.ipynb) |
