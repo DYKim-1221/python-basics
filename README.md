@@ -21,3 +21,4 @@ Goal: big-tech coding interviews (algorithms + SQL up to Hard) by summer 2027.
 | 2026-12-09 | Functions (def, return), input() + int(), even_sum | [day06_functions_input.ipynb](day06_functions_input.ipynb) |
 | 2026-12-11 | Tuples (unpacking), dict, set, bool, counting letters with a dict | [day07_dict_set.ipynb](day07_dict_set.ipynb) |
 | 2026-12-12 | Built-ins (len, sum, max, min, sorted, enumerate), first LeetCode: 1480 Running Sum (Accepted, O(n)) | [day08_builtins.ipynb](day08_builtins.ipynb) |
+| 2026-12-17 | String methods (split, join, count, replace), list comprehension, counting with a loop vs count() | [day09_split_join_comprehension.ipynb](day09_split_join_comprehension.ipynb) |
