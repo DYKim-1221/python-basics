@@ -10,6 +10,11 @@ Goal: big-tech coding interviews (algorithms + SQL up to Hard) by summer 2027.
 - Practice: Google Colab notebooks, committed here every day
 - Next: LeetCode SQL 50 and NeetCode 150
 
+## Practice sets
+
+One small set a day in [`practice/`](practice/): three exercises on one topic, with a check under each.
+The answers follow a day later. What I have worked through myself is in the log.
+
 ## Log
 | Date | Topics | File |
 |---|---|---|
